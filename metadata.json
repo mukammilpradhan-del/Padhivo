@@ -1,0 +1,6 @@
+{
+  "name": "Padhivo",
+  "description": "Premium productivity, focus sessions, app blocking, Pomodoro, and AI productivity coach inspired by ReGain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
